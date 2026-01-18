@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivay Travel Agency | Official Site</title>
+  
+  <style>
+    :root {
+      --primary: #ff9800;
+      --secondary: #007acc;
+      --bg: #ffffff;
+      --text: #333;
+      --card-bg: #fff;
+    }
+
+    .dark-mode {
+      --bg: #121212;
+      --text: #ffffff;
+      --card-bg: #1e1e1e;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+    body { 
+      background-color: var(--bg); 
+      color: var(--text); 
+      font-family: 'Segoe UI', Arial, sans-serif; 
+      transition: 0.4s;
+    }
+
+    /* Navbar */
+    nav {
+      background: #000;
+      color: white;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* Hero Section */
+    header {
+      height: 80vh;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                  url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80') center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      animation: fadeIn 1.5s ease;
+    }
+
+    header h1 { font-size: 3.5rem; margin-bottom: 10px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+
+    /* Button */
+    .btn {
+      background: var(--primary);
+      color: white;
+      padding: 12px 30px;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: 0.3s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { transform: scale(1.1); background: #e68a00; }
+
+    /* Section & Grid */
+    section { padding: 60px 10%; }
+    .title { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: var(--secondary); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+    .card:hover { transform: translateY(-10px); }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+
+    /* Contact Form */
+    .form-container {
+      background: var(--card-bg);
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    footer { background: #111; color: white; text-align: center; padding: 20px; }
+
+    /* Dark Mode Button */
+    .theme-toggle {
+      background: none;
+      border: 1px solid white;
+      color: white;
+      padding: 5px 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div style="font-size: 1.5rem; font-weight: bold;">SHIVAY TRAVELS</div>
+    <button class="theme-toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+  </nav>
+
+  <header>
+    <h1>Shivay Travel Agency</h1>
+    <p>Aapka Safar, Hamari Pehchan</p>
+    <a href="#contact" class="btn" style="margin-top: 20px;">Book Your Dream Trip</a>
+  </header>
+
+  <section id="services">
+    <h2 class="title">Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=500&q=60" alt="Tour">
+        <h3>Tour Packages</h3>
+        <p>Customized plans for families and couples.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500&q=60" alt="Hotel">
+        <h3>Hotel Booking</h3>
+        <p>Affordable luxury hotels across India.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500&q=60" alt="Car">
+        <h3>Car Rental</h3>
+        <p>Safe and comfortable travel 24/7.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #f0f8ff;">
+    <h2 class="title">Visit Our Office</h2>
+    <div style="border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.326282869408!2d75.8753!3d22.7196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDQzJzEwLjYiTiA3NcKwNTInMzEuMSJF!5e0!3m2!1sen!2sin!4v1614151234567" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="title">Quick Inquiry</h2>
+    <div class="form-container">
+      <form id="travelForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="tel" id="phone" placeholder="WhatsApp Number" required>
+        <select id="destination">
+          <option value="Gujarat">Gujarat</option>
+          <option value="Rajasthan">Rajasthan</option>
+          <option value="Goa">Goa</option>
+          <option value="Other">Other</option>
+        </select>
+        <button type="button" class="btn" style="width: 100%;" onclick="sendWhatsApp()">Send on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Shivay Travel Agency | Contact: 9993536512</p>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('dark-mode');
+    }
+
+    function sendWhatsApp() {
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      const dest = document.getElementById('destination').value;
+
+      if(name == "" || phone == "") {
+        alert("Kripya saari details bharein!");
+        return;
+      }
+
+      const message = `*Inquiry from Shivay Travels Website*%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Destination:* ${dest}`;
+      window.open(`https://wa.me/919993536512?text=${message}`, '_blank');
+    }
+  </script>
+
+</body>
+</html>
